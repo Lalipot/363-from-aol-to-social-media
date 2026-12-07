@@ -1,87 +1,4303 @@
 
-<!-- IDENTITY COMPARISON -->
+<!DOCTYPE html>
+<html lang="en">
 
-<article class="comparison-card">
+<head>
 
-    <div class="comparison-title">
-        <span>02 / DIGITAL IDENTITY</span>
-        <h3>From personal websites to social profiles</h3>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="An interactive digital history exhibit exploring how 1990s internet culture shaped modern communication.">
+
+    <title>From AOL to Social Media | A Digital History Exhibit</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+
+        /* Additional image improvements */
+
+        .comparison-image img {
+            width: 100%;
+            height: 320px;
+            object-fit: contain;
+            background: #e5e9ef;
+            padding: 12px;
+            cursor: zoom-in;
+        }
+
+        .timeline-visual img {
+            cursor: zoom-in;
+        }
+
+        .artifact-image img {
+            object-fit: contain;
+        }
+
+        .comparison-image figcaption {
+            padding: 12px 0;
+        }
+
+        .comparison-image figcaption a {
+            display: block;
+            margin-top: 6px;
+        }
+
+        .expression-photo {
+            background: #251f43;
+            border: 1px solid #625b84;
+            padding: 14px;
+        }
+
+        .expression-photo img {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: contain;
+            cursor: zoom-in;
+        }
+
+        .expression-photo figcaption {
+            color: #dedbeb;
+            font-size: 12px;
+            padding: 15px 5px 5px;
+        }
+
+        .expression-photo a {
+            color: #a2f7c6;
+        }
+
+        .gif-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin: 35px 0;
+        }
+
+        .gif-gallery figure {
+            background: #262144;
+            border: 1px solid #625b84;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gif-gallery img {
+            width: 100%;
+            height: 130px;
+            object-fit: contain;
+        }
+
+        .gif-gallery figcaption {
+            font-size: 12px;
+            color: #dedbeb;
+            margin-top: 15px;
+        }
+
+        .gif-gallery a {
+            color: #a2f7c6;
+        }
+
+        .image-credit,
+        .media-credit {
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 600px) {
+
+            .comparison-image img {
+                height: auto;
+                max-height: 380px;
+            }
+
+            .gif-gallery {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Skip to content
+</a>
+
+
+<!-- =========================================
+     NAVIGATION
+========================================== -->
+
+<header class="site-header">
+
+    <div class="container navigation">
+
+        <a href="#home" class="brand">
+
+            <span class="brand-icon">▣</span>
+
+            <span>
+                INTERNET<span class="brand-accent">HISTORY</span>
+                <small>1990s — TODAY</small>
+            </span>
+
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-expanded="false"
+                aria-controls="mainNavigation">
+
+            ☰ Menu
+
+        </button>
+
+        <nav id="mainNavigation"
+             aria-label="Main navigation">
+
+            <a href="#timeline">Timeline</a>
+            <a href="#archive">Archive</a>
+            <a href="#expression">Digital Identity</a>
+            <a href="#comparison">Then &amp; Now</a>
+            <a href="#personal">My Story</a>
+            <a href="#references">Sources</a>
+
+        </nav>
+
     </div>
 
-    <div class="comparison-grid">
+</header>
+
+
+<main id="main-content">
+
+
+<!-- =========================================
+     HERO
+========================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+
+                <span class="online-dot"></span>
+
+                A DIGITAL HISTORY EXHIBIT
+
+            </div>
+
+            <p class="hero-period">
+                1990s — PRESENT
+            </p>
+
+            <h1>
+
+                From AOL to
+                <span>Social Media.</span>
+
+            </h1>
+
+            <h2 class="hero-subtitle">
+
+                Before the feed, there was dial-up.
+
+            </h2>
+
+            <p class="hero-description">
+
+                Before likes, followers, and endless scrolling,
+                there were screen names, chatrooms,
+                animated GIFs, and personal websites.
+
+                Discover how 1990s internet culture helped
+                shape the way we communicate today.
+
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#timeline"
+                   class="button button-primary">
+
+                    Explore the timeline →
+
+                </a>
+
+                <a href="#archive"
+                   class="button button-outline">
+
+                    Browse the archive
+
+                </a>
+
+            </div>
+
+            <div class="hero-meta">
+
+                <span>HIST 363</span>
+                <span>Fall 2026</span>
+                <span>Ferrllyn Anne Alipot</span>
+
+            </div>
+
+        </div>
+
+        <figure class="hero-media">
+
+            <div class="retro-window">
+
+                <div class="window-bar">
+
+                    <span>
+                        America Online — Connecting
+                    </span>
+
+                    <div class="window-controls"
+                         aria-hidden="true">
+
+                        <span>−</span>
+                        <span>□</span>
+                        <span>×</span>
+
+                    </div>
+
+                </div>
+
+                <div class="video-screen">
+
+                    <video controls
+                           playsinline
+                           preload="metadata">
+
+                        <source
+                            src="./AOL-Online%20LoggingIn.mp4"
+                            type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                </div>
+
+                <div class="window-status">
+
+                    <span>
+
+                        <span class="online-dot"></span>
+
+                        Connection experience
+
+                    </span>
+
+                    <span>AOL</span>
+
+                </div>
+
+            </div>
+
+            <figcaption>
+
+                <strong>Remember logging on?</strong>
+
+                <p class="media-credit">
+
+                    Video: <em>AOL-Online LoggingIn.mp4.</em>
+
+                    Recording supplied by the project author.
+                    Original creator, recording date,
+                    source URL, and reuse permissions
+                    remain unverified.
+
+                    Presented as an illustrative login
+                    experience rather than verified footage
+                    from 1995.
+
+                </p>
+
+            </figcaption>
+
+        </figure>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     RESEARCH QUESTION
+========================================== -->
+
+<section class="intro-strip" id="research">
+
+    <div class="container intro-grid">
 
         <div>
 
-            <span class="comparison-era">THEN / MYSPACE</span>
+            <span class="eyebrow">
 
-            <figure class="comparison-image">
+                THE RESEARCH QUESTION
 
-                <img src="./myspace-profile.jpg"
-                     alt="Historical MySpace profile showing personalized online identity"
-                     loading="lazy">
+            </span>
 
-                <figcaption class="media-credit">
+            <h2>
 
-                    Image source: Wikimedia Commons,
+                How did we learn to communicate online?
+
+            </h2>
+
+        </div>
+
+        <p>
+
+            How did AOL, chatrooms, personal websites,
+            and visual expression during the 1990s
+            help shape the ways people communicate
+            and express their identities on social media today?
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     INTERACTIVE HISTORICAL TIMELINE
+========================================== -->
+
+<section class="section timeline-section" id="timeline">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="eyebrow">
+
+                    01 / INTERACTIVE TIMELINE
+
+                </span>
+
+                <h2>
+
+                    Travel through internet history.
+
+                </h2>
+
+            </div>
+
+            <p>
+
+                Select an era to explore authentic
+                historical visuals, communication practices,
+                and connections to modern social media.
+
+            </p>
+
+        </div>
+
+        <div class="timeline-navigation"
+             role="group"
+             aria-label="Select an internet era">
+
+            <button class="timeline-tab active"
+                    data-index="0"
+                    aria-pressed="true">
+
+                <span class="timeline-dot"></span>
+                <strong>1995</strong>
+                <span>AOL</span>
+
+            </button>
+
+            <button class="timeline-tab"
+                    data-index="1"
+                    aria-pressed="false">
+
+                <span class="timeline-dot"></span>
+                <strong>1990s</strong>
+                <span>GeoCities</span>
+
+            </button>
+
+            <button class="timeline-tab"
+                    data-index="2"
+                    aria-pressed="false">
+
+                <span class="timeline-dot"></span>
+                <strong>Late 1990s</strong>
+                <span>Messaging</span>
+
+            </button>
+
+            <button class="timeline-tab"
+                    data-index="3"
+                    aria-pressed="false">
+
+                <span class="timeline-dot"></span>
+                <strong>2000</strong>
+                <span>Xanga</span>
+
+            </button>
+
+            <button class="timeline-tab"
+                    data-index="4"
+                    aria-pressed="false">
+
+                <span class="timeline-dot"></span>
+                <strong>2000s</strong>
+                <span>MySpace</span>
+
+            </button>
+
+            <button class="timeline-tab"
+                    data-index="5"
+                    aria-pressed="false">
+
+                <span class="timeline-dot"></span>
+                <strong>Today</strong>
+                <span>Social Media</span>
+
+            </button>
+
+        </div>
+
+        <div class="timeline-panel" aria-live="polite">
+
+            <div class="timeline-media">
+
+                <div class="retro-window">
+
+                    <div class="window-bar"
+                         id="timelineWindow">
+
+                        America Online — 1995
+
+                    </div>
+
+                    <div class="timeline-visual"
+                         id="timelineVisual">
+
+                        <figure>
+
+                            <img
+                                src="./build-a-card-1995.jpg"
+                                alt="Build-A-Card website displayed in AOL's Windows browser in 1995"
+                                data-zoom>
+
+                            <figcaption class="media-credit">
+
+                                Image credit: Smithsonian.
+
+                                Build-A-Card displayed in
+                                AOL's browser for Windows, 1995.
+
+                                Published in Matt Novak,
+                                Smithsonian Magazine,
+                                December 14, 2012.
+
+                                <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                                   target="_blank"
+                                   rel="noopener">
+
+                                    Original image source ↗
+
+                                </a>
+
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-copy">
+
+                <span class="large-year"
+                      id="timelinePeriod">
+
+                    1995
+
+                </span>
+
+                <h3 id="timelineTitle">
+
+                    America Online
+
+                </h3>
+
+                <p id="timelineDescription">
+
+                    America Online introduced households
+                    to online services and electronic communication.
+
+                    Getting connected offered opportunities
+                    to explore information and communicate
+                    with others.
+
+                </p>
+
+                <div class="feature-tags"
+                     id="timelineFeatures">
+
+                    <span>Email</span>
+                    <span>Screen names</span>
+                    <span>Online communities</span>
+
+                </div>
+
+                <div class="connection-note">
+
+                    <span class="eyebrow">
+
+                        CONNECTION TO TODAY
+
+                    </span>
+
+                    <p id="timelineConnection">
+
+                        Usernames, electronic messaging,
+                        and online communities remain familiar
+                        parts of contemporary communication.
+
+                    </p>
+
+                </div>
+
+                <a id="timelineSource"
+                   href="https://youtu.be/1npzZu83AfU"
+                   target="_blank"
+                   rel="noopener"
+                   class="text-link">
+
+                    Explore related source ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <p class="section-footnote">
+
+            Timeline periods represent selected cultural
+            developments rather than exact platform launch dates.
+
+            Some later screenshots illustrate technologies
+            that developed over several years.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     PRIMARY SOURCE: AOL COMMERCIAL
+========================================== -->
+
+<section class="section promise-section" id="advertising">
+
+    <div class="container editorial-grid">
+
+        <figure class="advertisement-media">
+
+            <div class="television">
+
+                <div class="television-label">
+
+                    <span>ARCHIVE / 1995</span>
+                    <span>● ON AIR</span>
+
+                </div>
+
+                <div class="video-embed">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/1npzZu83AfU"
+                        title="1995 America Online television commercial"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+
+                    </iframe>
+
+                </div>
+
+                <div class="television-controls">
+
+                    <span>AMERICA ONLINE</span>
+                    <span>◉ ◉ ◉</span>
+
+                </div>
+
+            </div>
+
+            <figcaption class="media-credit">
+
+                America Online. (1995).
+
+                <em>Early AOL television commercial.</em>
+
+                [Television advertisement].
+
+                <a href="https://youtu.be/1npzZu83AfU"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original video source ↗
+
+                </a>
+
+            </figcaption>
+
+        </figure>
+
+        <div class="editorial-copy">
+
+            <span class="eyebrow">
+
+                02 / PRIMARY SOURCE
+
+            </span>
+
+            <h2>
+
+                The promise of getting online.
+
+            </h2>
+
+            <p class="lead">
+
+                What did the internet mean to consumers
+                before it became part of everyday life?
+
+            </p>
+
+            <p>
+
+                The 1995 AOL commercial illustrates
+                how companies introduced unfamiliar
+                online communication technologies
+                to potential users.
+
+            </p>
+
+            <p>
+
+                Advertising demonstrates how AOL wanted
+                consumers to understand its services.
+                It does not necessarily reflect
+                the experiences of every household.
+
+            </p>
+
+            <a href="#experience"
+               class="text-link">
+
+                Compare the promise with the experience →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     EVERYDAY INTERNET EXPERIENCE
+========================================== -->
+
+<section class="section experience-section" id="experience">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="eyebrow">
+
+                    03 / POPULAR SOURCE
+
+                </span>
+
+                <h2>
+
+                    Getting online wasn't always easy.
+
+                </h2>
+
+            </div>
+
+            <p>
+
+                Matt Novak's Smithsonian article provides
+                a retrospective account of using the
+                internet in 1995.
+
+            </p>
+
+        </div>
+
+        <div class="experience-grid">
+
+            <article class="experience-card">
+
+                <span class="experience-number">01</span>
+
+                <div class="experience-icon"
+                     aria-hidden="true">
+
+                    ☎
+
+                </div>
+
+                <h3>The phone line</h3>
+
+                <p>
+
+                    Dial-up connections could occupy
+                    the household telephone line.
+
+                </p>
+
+            </article>
+
+            <article class="experience-card">
+
+                <span class="experience-number">02</span>
+
+                <div class="experience-icon"
+                     aria-hidden="true">
+
+                    ◷
+
+                </div>
+
+                <h3>Limited time</h3>
+
+                <p>
+
+                    Novak remembers managing his online
+                    usage before unlimited monthly access.
+
+                </p>
+
+            </article>
+
+            <article class="experience-card">
+
+                <span class="experience-number">03</span>
+
+                <div class="experience-icon"
+                     aria-hidden="true">
+
+                    ✉
+
+                </div>
+
+                <h3>New connections</h3>
+
+                <p>
+
+                    Chatrooms offered opportunities
+                    to communicate beyond one's
+                    immediate surroundings.
+
+                </p>
+
+            </article>
+
+        </div>
+
+        <div class="source-banner">
+
+            <div>
+
+                <span class="eyebrow">
+
+                    FEATURED READING
+
+                </span>
+
+                <h3>
+
+                    Fun Places on the Internet (in 1995)
+
+                </h3>
+
+                <p>
+
+                    Matt Novak · Smithsonian Magazine
+                    · December 14, 2012
+
+                </p>
+
+            </div>
+
+            <a class="button button-primary"
+               href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+               target="_blank"
+               rel="noopener">
+
+                Read original article ↗
+
+            </a>
+
+        </div>
+
+        <p class="section-footnote">
+
+            Novak's account represents one person's
+            experience rather than every internet user's
+            experience during the 1990s.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     HISTORICAL IMAGE ARCHIVE
+========================================== -->
+
+<section class="section archive-section" id="archive">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="eyebrow">
+
+                    04 / HISTORICAL IMAGE ARCHIVE
+
+                </span>
+
+                <h2>
+
+                    What the internet looked like.
+
+                </h2>
+
+            </div>
+
+            <p>
+
+                Explore historical screenshots documented
+                in Matt Novak's Smithsonian Magazine article.
+
+                Select any image to enlarge it.
+
+            </p>
+
+        </div>
+
+        <div class="archive-grid">
+
+
+            <!-- SMITHSONIAN -->
+
+            <figure class="artifact featured-artifact">
+
+                <div class="artifact-image">
+
+                    <button type="button"
+                            class="image-expand"
+                            aria-label="Enlarge Smithsonian homepage">
+
+                        <img src="./smithsonian-1995.jpg"
+                             alt="Smithsonian homepage in 1995"
+                             loading="lazy"
+                             data-zoom>
+
+                    </button>
+
+                    <span class="image-year">1995</span>
+
+                </div>
+
+                <figcaption>
+
+                    <span class="artifact-category">
+
+                        INFORMATION &amp; EDUCATION
+
+                    </span>
+
+                    <h3>The Smithsonian Homepage</h3>
+
+                    <p>
+
+                        Cultural institutions established
+                        an early presence on the World Wide Web,
+                        allowing visitors to access information
+                        beyond physical museum spaces.
+
+                    </p>
+
+                    <div class="image-credit">
+
+                        <strong>Image credit:</strong>
+                        Smithsonian.
+
+                        Smithsonian homepage, 1995.
+
+                        Published in Matt Novak,
+                        <em>Fun Places on the Internet (in 1995).</em>
+
+                        Smithsonian Magazine,
+                        December 14, 2012.
+
+                        <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                           target="_blank"
+                           rel="noopener">
+
+                            Original image source ↗
+
+                        </a>
+
+                    </div>
+
+                </figcaption>
+
+            </figure>
+
+
+            <!-- BUILD A CARD -->
+
+            <figure class="artifact">
+
+                <div class="artifact-image">
+
+                    <button type="button"
+                            class="image-expand"
+                            aria-label="Enlarge Build-A-Card screenshot">
+
+                        <img
+                            src="./build-a-card-1995.jpg"
+                            alt="Build-A-Card website displayed in AOL's Windows browser in 1995"
+                            loading="lazy"
+                            data-zoom>
+
+                    </button>
+
+                    <span class="image-year">1995</span>
+
+                </div>
+
+                <figcaption>
+
+                    <span class="artifact-category">
+
+                        DIGITAL EXPRESSION
+
+                    </span>
+
+                    <h3>Build-A-Card</h3>
+
+                    <p>
+
+                        Personalized electronic greeting cards
+                        demonstrate how users could communicate
+                        through digital images and messages.
+
+                    </p>
+
+                    <div class="image-credit">
+
+                        <strong>Image credit:</strong>
+                        Smithsonian.
+
+                        Build-A-Card in America Online's
+                        Windows browser, 1995.
+
+                        Published in Matt Novak,
+                        Smithsonian Magazine,
+                        December 14, 2012.
+
+                        <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                           target="_blank"
+                           rel="noopener">
+
+                            Original image source ↗
+
+                        </a>
+
+                    </div>
+
+                </figcaption>
+
+            </figure>
+
+
+            <!-- KIDSCOM -->
+
+            <figure class="artifact">
+
+                <div class="artifact-image">
+
+                    <button type="button"
+                            class="image-expand"
+                            aria-label="Enlarge KidsCom screenshot">
+
+                        <img src="./kidscom-1995.jpg"
+                             alt="KidsCom homepage displayed in Netscape for Windows in 1995"
+                             loading="lazy"
+                             data-zoom>
+
+                    </button>
+
+                    <span class="image-year">1995</span>
+
+                </div>
+
+                <figcaption>
+
+                    <span class="artifact-category">
+
+                        ONLINE COMMUNITIES
+
+                    </span>
+
+                    <h3>KidsCom</h3>
+
+                    <p>
+
+                        KidsCom illustrates the development
+                        of online spaces intended for
+                        younger internet audiences.
+
+                    </p>
+
+                    <div class="image-credit">
+
+                        <strong>Image credit:</strong>
+                        Smithsonian.
+
+                        KidsCom homepage in Netscape
+                        for Windows, 1995.
+
+                        Published in Matt Novak,
+                        Smithsonian Magazine,
+                        December 14, 2012.
+
+                        <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                           target="_blank"
+                           rel="noopener">
+
+                            Original image source ↗
+
+                        </a>
+
+                    </div>
+
+                </figcaption>
+
+            </figure>
+
+
+            <!-- HILLSIDE ELEMENTARY -->
+
+            <figure class="artifact">
+
+                <div class="artifact-image">
+
+                    <button type="button"
+                            class="image-expand"
+                            aria-label="Enlarge Hillside Elementary screenshot">
+
+                        <img src="./hillside-1995.jpg"
+                             alt="Hillside Elementary School homepage displayed in Mosaic for Windows in 1995"
+                             loading="lazy"
+                             data-zoom>
+
+                    </button>
+
+                    <span class="image-year">1995</span>
+
+                </div>
+
+                <figcaption>
+
+                    <span class="artifact-category">
+
+                        EARLY WEB DESIGN
+
+                    </span>
+
+                    <h3>Hillside Elementary School</h3>
+
+                    <p>
+
+                        Schools experimented with the web
+                        as a space for sharing information
+                        and establishing an online presence.
+
+                    </p>
+
+                    <div class="image-credit">
+
+                        <strong>Image credit:</strong>
+                        Smithsonian.
+
+                        Hillside Elementary School homepage
+                        in Mosaic for Windows, 1995.
+
+                        Published in Matt Novak,
+                        Smithsonian Magazine,
+                        December 14, 2012.
+
+                        <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                           target="_blank"
+                           rel="noopener">
+
+                            Original image source ↗
+
+                        </a>
+
+                    </div>
+
+                </figcaption>
+
+            </figure>
+
+
+            <!-- DEAD SEA SCROLLS -->
+
+            <figure class="artifact">
+
+                <div class="artifact-image">
+
+                    <button type="button"
+                            class="image-expand"
+                            aria-label="Enlarge Dead Sea Scrolls exhibit">
+
+                        <img
+                            src="./dead-sea-scrolls-1995.jpg"
+                            alt="UNC virtual exhibit of the Dead Sea Scrolls displayed in Netscape for Mac"
+                            loading="lazy"
+                            data-zoom>
+
+                    </button>
+
+                    <span class="image-year">1995</span>
+
+                </div>
+
+                <figcaption>
+
+                    <span class="artifact-category">
+
+                        DIGITAL EXHIBITIONS
+
+                    </span>
+
+                    <h3>Dead Sea Scrolls Virtual Exhibit</h3>
+
+                    <p>
+
+                        An early example of presenting
+                        historical and educational material
+                        through an online exhibition.
+
+                    </p>
+
+                    <div class="image-credit">
+
+                        <strong>Image source:</strong>
+
+                        UNC virtual exhibit displayed
+                        in Netscape for Mac.
+
+                        Published in Matt Novak,
+                        Smithsonian Magazine,
+                        December 14, 2012.
+
+                        <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                           target="_blank"
+                           rel="noopener">
+
+                            Original image source ↗
+
+                        </a>
+
+                    </div>
+
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+        <div class="archive-footer">
+
+            <p>
+
+                These artifacts reveal how early websites
+                supported education, communication,
+                information sharing, and creative expression.
+
+            </p>
+
+            <a class="text-link"
+               href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+               target="_blank"
+               rel="noopener">
+
+                Explore the original collection ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     AUTHENTIC AOL MESSAGING SCREENSHOT
+========================================== -->
+
+<section class="section promise-section"
+         id="messaging-history">
+
+    <div class="container editorial-grid">
+
+        <figure class="comparison-image">
+
+            <img src="./aol-messenger.jpg"
+                 alt="Historical AOL Instant Messenger interface"
+                 loading="lazy"
+                 data-zoom>
+
+            <figcaption class="media-credit">
+
+                <strong>Image source:</strong>
+
+                AOL Instant Messenger interface.
+
+                Reproduced in
+                <em>13 Nostalgic AOL Images That Take
+                You Back to the Early Internet.</em>
+
+                Bring Back Dialup, August 12, 2025.
+
+                Original screenshot creator and date
+                have not been established.
+
+                <a href="https://bringbackdialup.com/digital-culture/nostalgic-aol-images/3020/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original image collection ↗
+
+                </a>
+
+            </figcaption>
+
+        </figure>
+
+        <div class="editorial-copy">
+
+            <span class="eyebrow">
+
+                ONLINE COMMUNICATION
+
+            </span>
+
+            <h2>
+
+                Before direct messages, there were buddy lists.
+
+            </h2>
+
+            <p class="lead">
+
+                Screen names, online status, and away messages
+                became part of the experience of
+                communicating online.
+
+            </p>
+
+            <p>
+
+                Early messaging services allowed users
+                to establish identities and communicate
+                through written conversations.
+
+            </p>
+
+            <p>
+
+                Many of these practices remain recognizable
+                in contemporary messaging applications.
+
+            </p>
+
+            <a href="#chatrooms" class="text-link">
+
+                Try the interactive chatroom →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     INTERACTIVE CHATROOM SIMULATION
+========================================== -->
+
+<section class="section chat-section" id="chatrooms">
+
+    <div class="container editorial-grid">
+
+        <div class="editorial-copy">
+
+            <span class="eyebrow">
+
+                05 / INTERACTIVE EXPERIENCE
+
+            </span>
+
+            <h2>
+
+                Remember your first screen name?
+
+            </h2>
+
+            <p class="lead">
+
+                Before followers and direct messages,
+                online identities often began with
+                a screen name.
+
+            </p>
+
+            <p>
+
+                Chatrooms introduced opportunities to meet
+                new people and participate in conversations
+                across physical distances.
+
+            </p>
+
+            <p>
+
+                My own experiences with AOL and Yahoo chatrooms
+                helped inspire this research.
+
+            </p>
+
+            <div class="activity-label">
+
+                TRY IT YOURSELF
+
+                <span>
+
+                    Choose a screen name and send a message.
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div>
+
+            <div class="retro-window chat-window">
+
+                <div class="window-bar">
+
+                    <span>
+
+                        Internet Chat — General Room
+
+                    </span>
+
+                    <span aria-hidden="true">□ ×</span>
+
+                </div>
+
+                <div class="chat-toolbar">
+
+                    <span>
+
+                        <span class="online-dot"></span>
+
+                        Connected
+
+                    </span>
+
+                    <span>3 fictional users</span>
+
+                </div>
+
+                <div class="chat-layout">
+
+                    <div class="chat-messages"
+                         id="chatMessages"
+                         aria-live="polite">
+
+                        <p class="system-message">
+
+                            You have entered the chatroom.
+
+                        </p>
+
+                        <p>
+
+                            <strong>StarGirl99:</strong>
+                            Hey! Anyone here?
+
+                        </p>
+
+                        <p>
+
+                            <strong>WebSurfer:</strong>
+                            Hi! Where are you from?
+
+                        </p>
+
+                        <p>
+
+                            <strong>HTMLKid:</strong>
+                            Check out my new homepage!
+
+                        </p>
+
+                    </div>
+
+                    <aside class="chat-users">
+
+                        <strong>Online</strong>
+
+                        <span>● StarGirl99</span>
+                        <span>● WebSurfer</span>
+                        <span>● HTMLKid</span>
+
+                    </aside>
+
+                </div>
+
+                <form class="chat-form"
+                      id="chatForm">
+
+                    <label for="chatName">
+
+                        Screen name
+
+                    </label>
+
+                    <input id="chatName"
+                           type="text"
+                           maxlength="25"
+                           placeholder="Example: WebDesigner99"
+                           required>
+
+                    <label for="chatMessage">
+
+                        Your message
+
+                    </label>
+
+                    <div class="chat-form-row">
+
+                        <input id="chatMessage"
+                               type="text"
+                               maxlength="150"
+                               placeholder="Type a message..."
+                               required>
+
+                        <button type="submit"
+                                class="retro-button">
+
+                            Send
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <p class="media-credit">
+
+                Original educational simulation created
+                for this exhibit using HTML, CSS,
+                and JavaScript.
+
+                Not an authentic historical screenshot.
+                Participants are fictional, and messages
+                are not transmitted to other users.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     DIGITAL EXPRESSION & GEOCITIES
+========================================== -->
+
+<section class="section expression-section"
+         id="expression">
+
+    <div class="container">
+
+        <span class="eyebrow">
+
+            06 / DIGITAL EXPRESSION
+
+        </span>
+
+        <h2>
+
+            Before filters, there were GIFs.
+
+        </h2>
+
+        <p class="section-intro">
+
+            The early web gave users opportunities
+            to express personality through graphics,
+            colorful backgrounds, animated images,
+            and personalized webpages.
+
+        </p>
+
+        <div class="expression-grid">
+
+            <figure class="expression-photo">
+
+                <img src="./geocities.jpg"
+                     alt="Cameron's World collage assembled from archived GeoCities graphics"
+                     loading="lazy"
+                     data-zoom>
+
+                <figcaption>
+
+                    <strong>Image credit:</strong>
+
+                    Cameron Askin,
+                    <em>Cameron's World.</em>
+
+                    Screenshot of a later digital collage
+                    assembled from archived GeoCities
+                    graphics and text dating from 1994–2009.
+
+                    This is not a screenshot of one
+                    original GeoCities homepage.
+
+                    <a href="https://www.cameronsworld.net/"
+                       target="_blank"
+                       rel="noopener">
+
+                        Original visual source ↗
+
+                    </a>
+
+                </figcaption>
+
+            </figure>
+
+            <div class="expression-copy">
+
+                <span class="eyebrow">
+
+                    PEER-REVIEWED RESEARCH
+
+                </span>
+
+                <h3>
+
+                    Images communicate more than words.
+
+                </h3>
+
+                <p>
+
+                    Kate M. Miltner and Tim Highfield
+                    examine the cultural significance of
+                    animated GIFs as tools of communication.
+
+                </p>
+
+                <p>
+
+                    Their research explores how GIFs
+                    communicate emotions, humor, and
+                    shared cultural knowledge.
+
+                </p>
+
+                <p>
+
+                    This helps connect earlier forms of
+                    visual expression with the continued
+                    importance of images in contemporary
+                    digital communication.
+
+                </p>
+
+                <a href="https://doi.org/10.1177/2056305117725223"
+                   target="_blank"
+                   rel="noopener"
+                   class="button button-light">
+
+                    Read the scholarly research ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="external-archives">
+
+            <article>
+
+                <span class="eyebrow">
+
+                    ARCHIVED GEOCITIES MATERIAL
+
+                </span>
+
+                <h3>Cameron's World</h3>
+
+                <p>
+
+                    Explore a digital collage assembled
+                    from historical GeoCities graphics and text.
+
+                </p>
+
+                <a href="https://www.cameronsworld.net/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Enter the collection ↗
+
+                </a>
+
+                <p class="media-credit">
+
+                    Source: Cameron Askin,
+                    <em>Cameron's World.</em>
+
+                    Archived GeoCities material, 1994–2009.
+
+                </p>
+
+            </article>
+
+            <article>
+
+                <span class="eyebrow">
+
+                    HISTORICAL ANIMATED GIFS
+
+                </span>
+
+                <h3>GifCities</h3>
+
+                <p>
+
+                    Discover historical animated graphics
+                    collected from archived GeoCities websites.
+
+                </p>
+
+                <a href="https://gifcities.org/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Explore historical GIFs ↗
+
+                </a>
+
+                <p class="media-credit">
+
+                    Source: Internet Archive,
+                    <em>GifCities.</em>
+
+                    Individual GIFs remain in the
+                    original external archive.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     INTERACTIVE HOMEPAGE CUSTOMIZER
+========================================== -->
+
+<section class="section customize-section" id="customize">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="eyebrow">
+
+                    07 / INTERACTIVE DESIGN EXPERIENCE
+
+                </span>
+
+                <h2>
+
+                    Create your own retro homepage.
+
+                </h2>
+
+            </div>
+
+            <p>
+
+                Experience how personal webpage customization
+                could communicate interests and identity.
+
+            </p>
+
+        </div>
+
+        <div class="customizer-layout">
+
+            <div class="customizer-controls">
+
+                <h3>Homepage Editor</h3>
+
+                <label for="homepageName">
+
+                    Page title
+
+                </label>
+
+                <input id="homepageName"
+                       type="text"
+                       maxlength="60"
+                       value="Welcome to My Homepage!">
+
+                <label for="backgroundSelect">
+
+                    Background color
+
+                </label>
+
+                <select id="backgroundSelect">
+
+                    <option value="#17104b">
+                        Midnight Purple
+                    </option>
+
+                    <option value="#000000">
+                        Classic Black
+                    </option>
+
+                    <option value="#003b70">
+                        Ocean Blue
+                    </option>
+
+                    <option value="#70204c">
+                        Retro Pink
+                    </option>
+
+                    <option value="#005a5a">
+                        Desktop Teal
+                    </option>
+
+                </select>
+
+                <label for="textSelect">
+
+                    Text color
+
+                </label>
+
+                <select id="textSelect">
+
+                    <option value="#ffff00">Neon Yellow</option>
+
+                    <option value="#ffffff">White</option>
+
+                    <option value="#7dff9e">Neon Green</option>
+
+                    <option value="#ffb3d9">Pink</option>
+
+                </select>
+
+                <label for="fontSelect">
+
+                    Font style
+
+                </label>
+
+                <select id="fontSelect">
+
+                    <option value="Courier New">
+                        Courier New
+                    </option>
+
+                    <option value="Times New Roman">
+                        Times New Roman
+                    </option>
+
+                    <option value="Arial">
+                        Arial
+                    </option>
+
+                    <option value="Comic Sans MS">
+                        Comic Sans
+                    </option>
+
+                </select>
+
+                <label for="patternSelect">
+
+                    Background pattern
+
+                </label>
+
+                <select id="patternSelect">
+
+                    <option value="stars">Stars</option>
+
+                    <option value="grid">Grid</option>
+
+                    <option value="plain">Solid Color</option>
+
+                </select>
+
+                <button id="resetHomepage"
+                        type="button"
+                        class="button button-outline">
+
+                    Reset design
+
+                </button>
+
+            </div>
+
+            <div class="customizer-preview">
+
+                <div class="retro-window">
+
+                    <div class="window-bar">
+
+                        <span>
+
+                            My Homepage — Browser Preview
+
+                        </span>
+
+                        <span aria-hidden="true">
+
+                            − □ ×
+
+                        </span>
+
+                    </div>
+
+                    <div class="browser-toolbar">
+
+                        <span>←</span>
+                        <span>→</span>
+
+                        <span class="browser-address">
+
+                            https://my-homepage.example/
+
+                        </span>
+
+                    </div>
+
+                    <div class="personal-homepage"
+                         id="homepagePreview"
+                         data-pattern="stars">
+
+                        <div class="homepage-stars"
+                             aria-hidden="true">
+
+                            ★ ✦ ★ ✦ ★
+
+                        </div>
+
+                        <h3 id="homepageTitle">
+
+                            Welcome to My Homepage!
+
+                        </h3>
+
+                        <hr>
+
+                        <p>
+
+                            Thanks for visiting my little
+                            corner of the World Wide Web!
+
+                        </p>
+
+                        <p>
+
+                            Music | Friends | Computers
+
+                        </p>
+
+                        <span class="guestbook">
+
+                            Guestbook
+
+                        </span>
+
+                        <p class="construction">
+
+                            UNDER CONSTRUCTION
+
+                        </p>
+
+                        <hr>
+
+                        <small>
+
+                            Visitor number: 000128
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <p class="media-credit">
+
+                    Original interactive educational simulation.
+                    Not an authentic archived GeoCities webpage.
+
+                    The visitor counter and browser address
+                    are illustrative.
+
+                    Related visual resource:
+
+                    <a href="https://www.cameronsworld.net/"
+                       target="_blank"
+                       rel="noopener">
+
+                        Cameron's World ↗
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     THEN VS NOW: AUTHENTIC SCREENSHOTS
+========================================== -->
+
+<section class="section comparison-section"
+         id="comparison">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="eyebrow">
+
+                    08 / HISTORICAL COMPARISONS
+
+                </span>
+
+                <h2>
+
+                    Different platforms. Familiar habits.
+
+                </h2>
+
+            </div>
+
+            <p>
+
+                Explore the evolution of online communication,
+                digital identity, personal publishing,
+                and visual expression through historical
+                and contemporary examples.
+
+            </p>
+
+        </div>
+
+
+        <!-- COMPARISON 1: MESSAGING -->
+
+        <article class="comparison-card">
+
+            <div class="comparison-title">
+
+                <span>01 / COMMUNICATION</span>
+
+                <h3>
+
+                    From buddy lists to mobile messaging.
+
+                </h3>
+
+            </div>
+
+            <div class="comparison-grid">
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        THEN / AOL INSTANT MESSENGER
+
+                    </span>
+
+                    <figure class="comparison-image">
+
+                        <img src="./aol-messenger.jpg"
+                             alt="Historical AOL Instant Messenger interface"
+                             loading="lazy"
+                             data-zoom>
+
+                        <figcaption class="media-credit">
+
+                            <strong>Image source:</strong>
+
+                            AOL Instant Messenger interface.
+
+                            Published in
+                            <em>13 Nostalgic AOL Images That
+                            Take You Back to the Early Internet.</em>
+
+                            Bring Back Dialup, August 12, 2025.
+
+                            Original screenshot creator and date
+                            are unverified.
+
+                            <a href="https://bringbackdialup.com/digital-culture/nostalgic-aol-images/3020/"
+                               target="_blank"
+                               rel="noopener">
+
+                                Original image collection ↗
+
+                            </a>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <h4>
+
+                        Screen names and online status
+
+                    </h4>
+
+                    <p>
+
+                        Users communicated through instant
+                        messages, screen names, buddy lists,
+                        and personalized away messages.
+
+                    </p>
+
+                </div>
+
+                <div class="comparison-arrow"
+                     aria-hidden="true">
+
+                    →
+
+                </div>
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        NOW / SIGNAL
+
+                    </span>
+
+                    <figure class="comparison-image">
+
+                        <img src="./signal-chat.png"
+                             alt="Signal mobile messaging interface from 2024"
+                             loading="lazy"
+                             data-zoom>
+
+                        <figcaption class="media-credit">
+
+                            <strong>Image credit:</strong>
+
+                            Signal Technology Foundation.
+
+                            <em>Signal Screenshot.png.</em>
+
+                            April 24, 2024.
+                            Wikimedia Commons.
+
+                            <a href="https://commons.wikimedia.org/wiki/File:Signal_Screenshot.png"
+                               target="_blank"
+                               rel="noopener">
+
+                                Original image and licensing ↗
+
+                            </a>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <h4>
+
+                        Mobile messaging
+
+                    </h4>
+
+                    <p>
+
+                        Contemporary messaging applications
+                        continue to support conversations,
+                        visual media, and personal connections
+                        across different devices.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="analysis-note">
+
+                <strong>What changed?</strong>
+
+                <p>
+
+                    Early messaging was commonly associated
+                    with desktop computers.
+
+                    Mobile applications allow similar
+                    interactions across more locations
+                    and devices.
+
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- COMPARISON 2: PERSONAL WEBSITE -->
+
+        <article class="comparison-card">
+
+            <div class="comparison-title">
+
+                <span>02 / PERSONAL EXPRESSION</span>
+
+                <h3>
+
+                    From personal websites to social profiles.
+
+                </h3>
+
+            </div>
+
+            <div class="comparison-grid">
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        THEN / GEOCITIES CULTURE
+
+                    </span>
+
+                    <figure class="comparison-image">
+
+                        <img src="./geocities.jpg"
+                             alt="Cameron's World collage of historical GeoCities graphics"
+                             loading="lazy"
+                             data-zoom>
+
+                        <figcaption class="media-credit">
+
+                            <strong>Image credit:</strong>
+
+                            Cameron Askin,
+                            <em>Cameron's World.</em>
+
+                            Later collage incorporating archived
+                            GeoCities material from 1994–2009.
+
+                            Not a screenshot of a single
+                            original historical homepage.
+
+                            <a href="https://www.cameronsworld.net/"
+                               target="_blank"
+                               rel="noopener">
+
+                                Original visual source ↗
+
+                            </a>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <h4>
+
+                        Creating a personal space online
+
+                    </h4>
+
+                    <p>
+
+                        Personal webpages allowed users to
+                        experiment with typography, backgrounds,
+                        HTML, banners, and graphics.
+
+                    </p>
+
+                </div>
+
+                <div class="comparison-arrow"
+                     aria-hidden="true">
+
+                    →
+
+                </div>
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        NOW / INSTAGRAM
+
+                    </span>
+
+                    <figure class="comparison-image">
+
+                        <img src="./instagram-profile.png"
+                             alt="Modified Instagram profile screenshot from 2022"
+                             loading="lazy"
+                             data-zoom>
+
+                        <figcaption class="media-credit">
+
+                            <strong>Image source:</strong>
+
+                            Wikimedia Commons.
+
+                            <em>Instagram licencing example.png.</em>
+
+                            May 12, 2022.
+
+                            Modified Instagram screenshot
+                            with copyrighted elements removed.
+
+                            The original file page documents
+                            the component image credits
+                            and licensing information.
+
+                            <a href="https://commons.wikimedia.org/wiki/File:Instagram_licencing_example.png"
+                               target="_blank"
+                               rel="noopener">
+
+                                Original image and attribution ↗
+
+                            </a>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <h4>
+
+                        Digital identity through profiles
+
+                    </h4>
+
+                    <p>
+
+                        Social media platforms provide
+                        structured spaces for photographs,
+                        biographies, interests,
+                        and shared visual content.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="analysis-note">
+
+                <strong>What changed?</strong>
+
+                <p>
+
+                    Early personal websites offered
+                    considerable freedom over page design.
+
+                    Modern social platforms generally
+                    provide standardized layouts while
+                    emphasizing shared content and
+                    social interaction.
+
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- COMPARISON 3: XANGA AND MYSPACE -->
+
+        <article class="comparison-card">
+
+            <div class="comparison-title">
+
+                <span>03 / THE TRANSITION TO SOCIAL NETWORKING</span>
+
+                <h3>
+
+                    From online journals to personalized profiles.
+
+                </h3>
+
+            </div>
+
+            <div class="comparison-grid">
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        2000 / XANGA
+
+                    </span>
+
+                    <figure class="comparison-image">
+
+                        <img src="./xanga.jpg"
+                             alt="Historical Xanga website from 2000"
+                             loading="lazy"
+                             data-zoom>
+
+                        <figcaption class="media-credit">
+
+                            <strong>Image source:</strong>
+
+                            Web Design Museum.
+
+                            <em>Xanga in 2000.</em>
+
+                            Historical website capture.
+
+                            The source page includes
+                            a corresponding Internet Archive link.
+
+                            <a href="https://www.webdesignmuseum.org/gallery/xanga-2000"
+                               target="_blank"
+                               rel="noopener">
+
+                                Original historical screenshot ↗
+
+                            </a>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <h4>
+
+                        Online journals and personal publishing
+
+                    </h4>
+
+                    <p>
+
+                        Xanga provides an example of how
+                        online publishing developed into
+                        spaces for sharing personal experiences
+                        and interacting with others.
+
+                    </p>
+
+                </div>
+
+                <div class="comparison-arrow"
+                     aria-hidden="true">
+
+                    →
+
+                </div>
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        LATER / MYSPACE
+
+                    </span>
+
+                    <figure class="comparison-image">
+
+                        <img src="./myspace-profile.jpg"
+                             alt="MySpace profile documented on Wikimedia Commons"
+                             loading="lazy"
+                             data-zoom>
+
+                        <figcaption class="media-credit">
+
+                            <strong>Image credit:</strong>
+
+                            Wikawika1212.
+
+                            <em>Myspace profile.jpg.</em>
+
+                            Wikimedia Commons.
+
+                            The source identifies the image
+                            as Summer Soundtrack.
+
+                            <a href="https://commons.wikimedia.org/wiki/File:Myspace_profile.jpg"
+                               target="_blank"
+                               rel="noopener">
+
+                                Original image and licensing ↗
+
+                            </a>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <h4>
+
+                        Personal profiles and social networking
+
+                    </h4>
+
+                    <p>
+
+                        MySpace provided opportunities to
+                        communicate identity through
+                        profile customization, music,
+                        images, and social connections.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="analysis-note">
+
+                <strong>What changed?</strong>
+
+                <p>
+
+                    Later platforms combined personal publishing,
+                    customizable identity, and social networking.
+
+                    These developments help illustrate
+                    continuity between earlier internet
+                    practices and contemporary social media.
+
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- COMPARISON 4: VISUAL EXPRESSION -->
+
+        <article class="comparison-card">
+
+            <div class="comparison-title">
+
+                <span>04 / VISUAL COMMUNICATION</span>
+
+                <h3>
+
+                    From digital greeting cards to visual messages.
+
+                </h3>
+
+            </div>
+
+            <div class="comparison-grid">
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        THEN / 1995
+
+                    </span>
+
+                    <figure class="comparison-image">
+
+                        <img src="./build-a-card-1995.jpg"
+                             alt="Build-A-Card displayed in AOL's browser in 1995"
+                             loading="lazy"
+                             data-zoom>
+
+                        <figcaption class="media-credit">
+
+                            <strong>Image credit:</strong>
+
+                            Smithsonian.
+
+                            Build-A-Card, 1995.
+
+                            Published in Matt Novak,
+                            Smithsonian Magazine,
+                            December 14, 2012.
+
+                            <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                               target="_blank"
+                               rel="noopener">
+
+                                Original image source ↗
+
+                            </a>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <h4>
+
+                        Personalized digital greetings
+
+                    </h4>
+
+                    <p>
+
+                        Early online greeting cards
+                        combined written messages
+                        with visual expression.
+
+                    </p>
+
+                </div>
+
+                <div class="comparison-arrow"
+                     aria-hidden="true">
+
+                    →
+
+                </div>
+
+                <div>
+
+                    <span class="comparison-era">
+
+                        NOW / VISUAL REACTIONS
+
+                    </span>
+
+                    <div class="reaction-interface">
+
+                        <span>😊</span>
+                        <span>❤️</span>
+                        <span>😂</span>
+                        <span>🎉</span>
+
+                    </div>
+
+                    <p class="media-credit">
+
+                        Original HTML illustration
+                        using standard Unicode emoji.
+
+                        This is an educational demonstration,
+                        not a screenshot of a particular platform.
+
+                        Related scholarly research:
+
+                        <a href="https://doi.org/10.1177/2056305117725223"
+                           target="_blank"
+                           rel="noopener">
+
+                            Miltner &amp; Highfield (2017) ↗
+
+                        </a>
+
+                    </p>
+
+                    <h4>
+
+                        Reactions and visual messages
+
+                    </h4>
+
+                    <p>
+
+                        Images, emoji, stickers, and GIFs
+                        provide additional ways to express
+                        emotions and communicate meaning.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="analysis-note">
+
+                <strong>What changed?</strong>
+
+                <p>
+
+                    Visual expression remains an important
+                    component of online communication,
+                    even as the formats and platforms change.
+
+                </p>
+
+            </div>
+
+        </article>
+
+        <div class="analysis-note">
+
+            <strong>Historical interpretation</strong>
+
+            <p>
+
+                These comparisons illustrate continuity
+                and change in online communication.
+
+                They do not establish that every modern
+                feature originated from a specific early platform.
+
+                Xanga and MySpace are included as later
+                developments rather than examples of
+                1995 internet culture.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     PERSONAL STORY
+========================================== -->
+
+<section class="section personal-section" id="personal">
+
+    <div class="container personal-grid">
+
+        <div class="personal-visual">
+
+            <span class="eyebrow">
+
+                A PERSONAL MEMORY
+
+            </span>
+
+            <blockquote>
+
+                “Computers are the future.”
+
+            </blockquote>
+
+            <p>
+
+                My mother's advice, as I remember it.
+
+            </p>
+
+            <div class="code-snippet"
+                 aria-hidden="true">
+
+                <span>&lt;html&gt;</span>
+
+                <span>
+
+                    &nbsp;&nbsp;&lt;title&gt;
+                    My Future
+                    &lt;/title&gt;
+
+                </span>
+
+                <span>
+
+                    &nbsp;&nbsp;&lt;body&gt;
+
+                </span>
+
+                <span class="code-accent">
+
+                    &nbsp;&nbsp;&nbsp;&nbsp;Keep creating.
+
+                </span>
+
+                <span>
+
+                    &nbsp;&nbsp;&lt;/body&gt;
+
+                </span>
+
+                <span>&lt;/html&gt;</span>
+
+            </div>
+
+            <p class="illustration-credit">
+
+                Original typographic illustration
+                created for this exhibit.
+
+            </p>
+
+        </div>
+
+        <div class="personal-copy">
+
+            <span class="eyebrow">
+
+                09 / MY PERSONAL CONNECTION
+
+            </span>
+
+            <h2>
+
+                Where my digital journey began.
+
+            </h2>
+
+            <p>
+
+                I grew up during a time when getting
+                online was still something new and exciting.
+
+                My mom encouraged me to take computer
+                classes because she believed computers
+                were the future.
+
+            </p>
+
+            <p>
+
+                At ten years old, I remember learning
+                to program a computer to play
+                “Twinkle, Twinkle, Little Star.”
+
+            </p>
+
+            <p>
+
+                In middle school, I learned HTML.
+                I began uploading pictures, creating
+                banners, adding music, and customizing
+                my online pages.
+
+            </p>
+
+            <p>
+
+                I also spent time in AOL and Yahoo
+                chatrooms, communicating with people
+                from different places.
+
+            </p>
+
+            <p>
+
+                Later platforms such as Xanga and MySpace
+                provide additional examples of the
+                personalization and communication practices
+                that interest me.
+
+            </p>
+
+            <p>
+
+                At the time, I was simply having fun.
+
+                Looking back, these experiences helped
+                shape my interest in digital media,
+                graphic design, and web development.
+
+            </p>
+
+            <p>
+
+                This project connects my personal experiences
+                with historical research to better understand
+                how familiar communication practices developed
+                across different generations of internet culture.
+
+            </p>
+
+            <p class="media-credit">
+
+                Source: Project author's personal recollections,
+                as documented in the research proposal.
+
+                These memories represent an individual perspective.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     CONCLUSION
+========================================== -->
+
+<section class="section conclusion-section"
+         id="conclusion">
+
+    <div class="container">
+
+        <span class="eyebrow">
+
+            10 / WHAT THE RESEARCH REVEALS
+
+        </span>
+
+        <h2>
+
+            The platforms changed.<br>
+
+            The desire to connect remained.
+
+        </h2>
+
+        <div class="conclusion-grid">
+
+            <article>
+
+                <span>01</span>
+
+                <h3>Connection</h3>
+
+                <p>
+
+                    Online communities introduced new
+                    opportunities to communicate
+                    across physical distances.
+
+                </p>
+
+            </article>
+
+            <article>
+
+                <span>02</span>
+
+                <h3>Identity</h3>
+
+                <p>
+
+                    Screen names and personal webpages
+                    offered opportunities to create
+                    recognizable online identities.
+
+                </p>
+
+            </article>
+
+            <article>
+
+                <span>03</span>
+
+                <h3>Expression</h3>
+
+                <p>
+
+                    Images, GIFs, and visual design
+                    expanded the possibilities
+                    of digital communication.
+
+                </p>
+
+            </article>
+
+        </div>
+
+        <p class="conclusion-text">
+
+            The internet culture of the 1990s provides
+            historical context for understanding modern
+            social media.
+
+            Rather than claiming that all contemporary
+            online practices originated during that decade,
+            this exhibit highlights how earlier practices
+            of communication, identity, and expression
+            continued and evolved.
+
+        </p>
+
+        <a class="button button-light"
+           href="#timeline">
+
+            Revisit the timeline ↑
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     RESEARCH REFERENCES
+========================================== -->
+
+<section class="section references-section"
+         id="references">
+
+    <div class="container">
+
+        <span class="eyebrow">
+
+            11 / RESEARCH DOCUMENTATION
+
+        </span>
+
+        <h2>Research References</h2>
+
+        <p class="section-intro">
+
+            These three sources form the foundation
+            of the original research proposal
+            and annotated bibliography.
+
+            Additional image and archival sources
+            are listed separately below.
+
+        </p>
+
+        <div class="reference-list">
+
+            <article class="reference"
+                     id="ref-aol">
+
+                <span class="reference-number">01</span>
+
+                <div>
+
+                    <span class="eyebrow">
+
+                        PRIMARY SOURCE
+
+                    </span>
+
+                    <p>
+
+                        America Online. (1995).
+
+                        <em>Early AOL television commercial.</em>
+
+                        [Television advertisement].
+
+                    </p>
+
+                    <a href="https://youtu.be/1npzZu83AfU"
+                       target="_blank"
+                       rel="noopener">
+
+                        View primary source ↗
+
+                    </a>
+
+                </div>
+
+            </article>
+
+            <article class="reference"
+                     id="ref-smithsonian">
+
+                <span class="reference-number">02</span>
+
+                <div>
+
+                    <span class="eyebrow">
+
+                        POPULAR SOURCE
+
+                    </span>
+
+                    <p>
+
+                        Novak, M. (2012, December 14).
+
+                        Fun places on the internet (in 1995).
+
+                        <em>Smithsonian Magazine.</em>
+
+                    </p>
+
+                    <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                       target="_blank"
+                       rel="noopener">
+
+                        Read original article ↗
+
+                    </a>
+
+                </div>
+
+            </article>
+
+            <article class="reference"
+                     id="ref-gif">
+
+                <span class="reference-number">03</span>
+
+                <div>
+
+                    <span class="eyebrow">
+
+                        PEER-REVIEWED SOURCE
+
+                    </span>
+
+                    <p>
+
+                        Miltner, K. M., &amp;
+                        Highfield, T. (2017).
+
+                        Never gonna GIF you up:
+                        Analyzing the cultural significance
+                        of the animated GIF.
+
+                        <em>Social Media + Society, 3</em>(3).
+
+                    </p>
+
+                    <a href="https://doi.org/10.1177/2056305117725223"
+                       target="_blank"
+                       rel="noopener">
+
+                        https://doi.org/10.1177/2056305117725223
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- MULTIMEDIA CREDITS -->
+
+        <h2 class="credits-heading">
+
+            Multimedia &amp; Archive Credits
+
+        </h2>
+
+        <div class="credits-list">
+
+            <details open>
+
+                <summary>
+
+                    Smithsonian historical screenshots
+
+                </summary>
+
+                <p>
+
+                    Historical screenshots published
+                    in Matt Novak's Smithsonian Magazine
+                    article, December 14, 2012.
+
+                </p>
+
+                <ul>
+
+                    <li>Smithsonian Homepage, 1995</li>
+
+                    <li>Build-A-Card, 1995</li>
+
+                    <li>KidsCom, 1995</li>
+
+                    <li>Hillside Elementary School, 1995</li>
+
+                    <li>UNC Dead Sea Scrolls virtual exhibit</li>
+
+                </ul>
+
+                <p>
+
+                    Individual source information appears
+                    beneath every corresponding image.
+
+                </p>
+
+                <a href="https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original image collection ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>AOL Instant Messenger</summary>
+
+                <p>
+
+                    <em>13 Nostalgic AOL Images That Take
+                    You Back to the Early Internet.</em>
+
+                    Bring Back Dialup,
+                    August 12, 2025.
+
+                    Original screenshot creator and date
+                    have not been independently established.
+
+                </p>
+
+                <a href="https://bringbackdialup.com/digital-culture/nostalgic-aol-images/3020/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original image collection ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>Cameron's World</summary>
+
+                <p>
+
+                    Cameron Askin.
+
+                    <em>Cameron's World.</em>
+
+                    Later web collage incorporating archived
+                    GeoCities graphics and text
+                    dating from 1994–2009.
+
+                </p>
+
+                <a href="https://www.cameronsworld.net/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original visual source ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>Xanga in 2000</summary>
+
+                <p>
+
+                    Web Design Museum.
+
+                    <em>Xanga in 2000.</em>
+
+                    Historical website capture.
+
+                </p>
+
+                <a href="https://www.webdesignmuseum.org/gallery/xanga-2000"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original historical screenshot ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>MySpace profile</summary>
+
+                <p>
+
+                    Wikawika1212.
+
                     <em>Myspace profile.jpg.</em>
 
-                    <a href="https://commons.wikimedia.org/wiki/File:Myspace_profile.jpg"
-                       target="_blank" rel="noopener">
-                        Original image and attribution ↗
+                    Wikimedia Commons.
+
+                    Image identified as Summer Soundtrack.
+
+                </p>
+
+                <a href="https://commons.wikimedia.org/wiki/File:Myspace_profile.jpg"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original image, creator, and licensing ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>Instagram profile example</summary>
+
+                <p>
+
+                    Wikimedia Commons.
+
+                    <em>Instagram licencing example.png.</em>
+
+                    May 12, 2022.
+
+                    Modified screenshot with copyrighted
+                    elements removed.
+
+                    Component image credits and licensing
+                    are documented on the original file page.
+
+                </p>
+
+                <a href="https://commons.wikimedia.org/wiki/File:Instagram_licencing_example.png"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original image and licensing ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>Signal messaging application</summary>
+
+                <p>
+
+                    Signal Technology Foundation.
+
+                    <em>Signal Screenshot.png.</em>
+
+                    April 24, 2024.
+
+                    Wikimedia Commons.
+
+                </p>
+
+                <a href="https://commons.wikimedia.org/wiki/File:Signal_Screenshot.png"
+                   target="_blank"
+                   rel="noopener">
+
+                    Original image and licensing ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>GifCities</summary>
+
+                <p>
+
+                    Internet Archive.
+
+                    <em>GifCities.</em>
+
+                    Search resource for archived
+                    GeoCities animated GIFs.
+
+                    Linked as a supplemental visual resource.
+
+                </p>
+
+                <a href="https://gifcities.org/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Historical GIF collection ↗
+
+                </a>
+
+            </details>
+
+            <details>
+
+                <summary>AOL login recording</summary>
+
+                <p>
+
+                    AOL-Online LoggingIn.mp4.
+
+                    Recording supplied by the project author.
+
+                    Original creator, recording date,
+                    source URL, and reuse permissions
+                    remain unverified.
+
+                </p>
+
+                <p>
+
+                    Presented as an illustrative
+                    login experience rather than verified
+                    footage from 1995.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Internet Archive</summary>
+
+                <p>
+
+                    Internet Archive, Wayback Machine.
+
+                    Supplemental resources for exploring
+                    historical website captures.
+
+                </p>
+
+                <p>
+
+                    <a href="https://web.archive.org/web/*/http://www.xanga.com/"
+                       target="_blank"
+                       rel="noopener">
+
+                        Xanga archives ↗
+
                     </a>
 
-                </figcaption>
+                </p>
 
-            </figure>
+                <p>
 
-            <h4>Personalized online profiles</h4>
+                    <a href="https://web.archive.org/web/*/http://www.myspace.com/"
+                       target="_blank"
+                       rel="noopener">
 
-            <p>
-                Users expressed their identity through
-                customized layouts, music, images,
-                interests, and personal information.
-            </p>
+                        MySpace archives ↗
+
+                    </a>
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Interactive illustrations</summary>
+
+                <p>
+
+                    The chatroom simulation,
+                    personal homepage customizer,
+                    emoji demonstration, retro browser frames,
+                    and typographic illustrations
+                    are original educational components
+                    created using HTML, CSS, and JavaScript.
+
+                </p>
+
+                <p>
+
+                    These elements are distinguished
+                    from authentic historical screenshots.
+
+                    No AI-generated photographs
+                    or fabricated historical screenshots
+                    are presented as archival evidence.
+
+                </p>
+
+            </details>
 
         </div>
 
-        <div class="comparison-arrow"
-             aria-hidden="true">→</div>
+        <p class="section-footnote">
 
-        <div>
+            Source attribution is provided for
+            historical and educational documentation.
 
-            <span class="comparison-era">NOW / INSTAGRAM</span>
+            Attribution alone does not establish
+            copyright permission or unrestricted reuse rights.
 
-            <figure class="comparison-image">
-
-                <img src="./instagram-profile.png"
-                     alt="Instagram profile example showing modern digital identity"
-                     loading="lazy">
-
-                <figcaption class="media-credit">
-
-                    Image source: Wikimedia Commons,
-                    <em>Instagram licencing example.png</em>,
-                    2022.
-
-                    <a href="https://commons.wikimedia.org/wiki/File:Instagram_licencing_example.png"
-                       target="_blank" rel="noopener">
-                        Original image and attribution ↗
-                    </a>
-
-                </figcaption>
-
-            </figure>
-
-            <h4>Modern social media profiles</h4>
-
-            <p>
-                Users express their identity through
-                profile photographs, biographies,
-                visual posts, and shared interests.
-            </p>
-
-        </div>
+        </p>
 
     </div>
 
-</article>
+</section>
+
+</main>
+
+
+<!-- =========================================
+     IMAGE LIGHTBOX
+========================================== -->
+
+<dialog id="imageDialog"
+        aria-label="Historical image viewer">
+
+    <form method="dialog">
+
+        <button class="dialog-close"
+                aria-label="Close image viewer">
+
+            Close ×
+
+        </button>
+
+    </form>
+
+    <img id="lightboxImage" alt="">
+
+    <p id="lightboxCaption"></p>
+
+</dialog>
+
+
+<!-- =========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+    <div class="container footer-grid">
+
+        <div>
+
+            <span class="eyebrow">
+
+                A DIGITAL HISTORY EXHIBIT
+
+            </span>
+
+            <h2>
+
+                From AOL to Social Media.
+
+            </h2>
+
+            <p>
+
+                How 1990s Internet Culture Changed Communication
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <strong>Ferrllyn Anne Alipot</strong>
+
+            <p>HIST 363</p>
+
+            <p>
+
+                20th Century U.S. Popular,
+                Mass and Counter-Culture
+
+            </p>
+
+            <p>
+
+                University of Hawaiʻi – West Oʻahu
+
+            </p>
+
+            <p>Fall 2026</p>
+
+        </div>
+
+        <a href="#home"
+           class="back-to-top">
+
+            Back to top ↑
+
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================== -->
+
+<script>
+
+/* MOBILE NAVIGATION */
+
+const menuToggle =
+    document.getElementById("menuToggle");
+
+const mainNavigation =
+    document.getElementById("mainNavigation");
+
+menuToggle.addEventListener("click", () => {
+
+    const open =
+        menuToggle.getAttribute("aria-expanded") === "true";
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(!open)
+    );
+
+    mainNavigation.classList.toggle(
+        "open",
+        !open
+    );
+
+});
+
+mainNavigation.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        mainNavigation.classList.remove("open");
+
+        menuToggle.setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+    });
+
+});
+
+
+/* SOURCE URLS */
+
+const sources = {
+
+    smithsonian:
+        "https://www.smithsonianmag.com/history/fun-places-on-the-internet-in-1995-161757121/",
+
+    aol:
+        "https://youtu.be/1npzZu83AfU",
+
+    aim:
+        "https://bringbackdialup.com/digital-culture/nostalgic-aol-images/3020/",
+
+    geocities:
+        "https://www.cameronsworld.net/",
+
+    xanga:
+        "https://www.webdesignmuseum.org/gallery/xanga-2000",
+
+    myspace:
+        "https://commons.wikimedia.org/wiki/File:Myspace_profile.jpg",
+
+    instagram:
+        "https://commons.wikimedia.org/wiki/File:Instagram_licencing_example.png",
+
+    signal:
+        "https://commons.wikimedia.org/wiki/File:Signal_Screenshot.png",
+
+    gifs:
+        "https://doi.org/10.1177/2056305117725223"
+
+};
+
+
+/* TIMELINE CONTENT AND AUTHENTIC VISUALS */
+
+const timelineData = [
+
+    {
+
+        period: "1995",
+
+        title: "America Online",
+
+        description:
+            "America Online introduced households to online services and electronic communication. Getting connected offered opportunities to explore information and communicate with others.",
+
+        features: [
+            "Email",
+            "Screen names",
+            "Online communities"
+        ],
+
+        connection:
+            "Usernames, electronic messaging, and online communities remain familiar parts of contemporary communication.",
+
+        image: "./build-a-card-1995.jpg",
+
+        alt:
+            "Build-A-Card displayed in AOL's Windows browser in 1995",
+
+        credit:
+            "Image credit: Smithsonian. Build-A-Card, 1995. Published in Matt Novak, Smithsonian Magazine, December 14, 2012.",
+
+        imageSource: sources.smithsonian,
+
+        source: sources.aol
+
+    },
+
+    {
+
+        period: "1990s",
+
+        title: "GeoCities and Personal Websites",
+
+        description:
+            "Personal websites gave users opportunities to experiment with HTML, graphics, interests, and individualized online spaces.",
+
+        features: [
+            "HTML",
+            "Personal websites",
+            "Animated graphics"
+        ],
+
+        connection:
+            "Creating an online space that reflects personal identity remains a familiar practice across modern platforms.",
+
+        image: "./geocities.jpg",
+
+        alt:
+            "Cameron's World collage of historical GeoCities material",
+
+        credit:
+            "Image credit: Cameron Askin, Cameron's World. Later collage incorporating archived GeoCities material from 1994–2009. Not a screenshot of a single original webpage.",
+
+        imageSource: sources.geocities,
+
+        source: sources.geocities
+
+    },
+
+    {
+
+        period: "Late 1990s",
+
+        title: "Chatrooms and Instant Messaging",
+
+        description:
+            "Chatrooms and messaging services allowed users to communicate through screen names and online conversations. My personal experiences included AOL and Yahoo chatrooms.",
+
+        features: [
+            "Screen names",
+            "Conversations",
+            "Online friends"
+        ],
+
+        connection:
+            "Group chats and contemporary messaging applications continue to provide opportunities for online conversation.",
+
+        image: "./aol-messenger.jpg",
+
+        alt:
+            "Historical AOL Instant Messenger interface",
+
+        credit:
+            "Image source: Bring Back Dialup, 13 Nostalgic AOL Images That Take You Back to the Early Internet, August 12, 2025. Original screenshot creator and date are unverified.",
+
+        imageSource: sources.aim,
+
+        source: sources.aim
+
+    },
+
+    {
+
+        period: "2000",
+
+        title: "Xanga",
+
+        description:
+            "Xanga provides a later example of online publishing, personal journals, and social interaction.",
+
+        features: [
+            "Online journals",
+            "Personal updates",
+            "Communities"
+        ],
+
+        connection:
+            "Sharing personal experiences and updates through online posts remains a familiar form of digital expression.",
+
+        image: "./xanga.jpg",
+
+        alt:
+            "Historical Xanga website capture from 2000",
+
+        credit:
+            "Image source: Web Design Museum, Xanga in 2000. Historical website capture with a corresponding Internet Archive link.",
+
+        imageSource: sources.xanga,
+
+        source: sources.xanga
+
+    },
+
+    {
+
+        period: "2000s",
+
+        title: "MySpace",
+
+        description:
+            "MySpace provides a later comparison for exploring personalized profiles, music, visual identity, and social connections.",
+
+        features: [
+            "Profiles",
+            "Music",
+            "Customization"
+        ],
+
+        connection:
+            "Modern social media profiles continue to communicate identity through images, personal information, and shared interests.",
+
+        image: "./myspace-profile.jpg",
+
+        alt:
+            "MySpace profile documented in Wikimedia Commons",
+
+        credit:
+            "Image credit: Wikawika1212, Myspace profile.jpg, Wikimedia Commons. Source description: Summer Soundtrack. See original file page for licensing.",
+
+        imageSource: sources.myspace,
+
+        source:
+            "https://web.archive.org/web/*/http://www.myspace.com/"
+
+    },
+
+    {
+
+        period: "Today",
+
+        title: "Modern Social Media",
+
+        description:
+            "Contemporary platforms combine messaging, visual expression, profiles, and online communities.",
+
+        features: [
+            "Direct messages",
+            "Visual content",
+            "Digital identity"
+        ],
+
+        connection:
+            "Although the platforms have changed, familiar practices of connection and digital self-expression remain recognizable.",
+
+        image: "./instagram-profile.png",
+
+        alt:
+            "Modified Instagram profile screenshot from 2022",
+
+        credit:
+            "Image source: Wikimedia Commons, Instagram licencing example.png, May 12, 2022. Modified screenshot with copyrighted elements removed. Component credits and licensing appear on the original file page.",
+
+        imageSource: sources.instagram,
+
+        source: sources.gifs
+
+    }
+
+];
+
+
+/* IMAGE ERROR HANDLING */
+
+function addImageFallback(image) {
+
+    function handleError() {
+
+        if (image.dataset.failed === "true") {
+
+            return;
+
+        }
+
+        image.dataset.failed = "true";
+
+        image.hidden = true;
+
+        const fallback =
+            document.createElement("div");
+
+        fallback.className = "image-fallback";
+
+        fallback.textContent =
+            "Image currently unavailable. View the original source link below.";
+
+        const parent = image.parentElement;
+
+        parent.appendChild(fallback);
+
+        if (parent.classList.contains("image-expand")) {
+
+            parent.disabled = true;
+
+        }
+
+    }
+
+    image.addEventListener("error", handleError);
+
+    if (image.complete && image.naturalWidth === 0) {
+
+        handleError();
+
+    }
+
+}
+
+document.querySelectorAll(
+    "main img"
+).forEach(addImageFallback);
+
+
+/* INTERACTIVE IMAGE TIMELINE */
+
+const timelineTabs =
+    document.querySelectorAll(".timeline-tab");
+
+function createTimelineVisual(item) {
+
+    const container =
+        document.getElementById("timelineVisual");
+
+    container.replaceChildren();
+
+    const figure =
+        document.createElement("figure");
+
+    const image =
+        document.createElement("img");
+
+    image.alt = item.alt;
+
+    image.setAttribute("data-zoom", "");
+
+    image.loading = "eager";
+
+    const caption =
+        document.createElement("figcaption");
+
+    caption.className = "media-credit";
+
+    caption.appendChild(
+        document.createTextNode(item.credit + " ")
+    );
+
+    const link =
+        document.createElement("a");
+
+    link.href = item.imageSource;
+
+    link.target = "_blank";
+
+    link.rel = "noopener";
+
+    link.textContent =
+        "Original image source ↗";
+
+    caption.appendChild(link);
+
+    figure.append(image, caption);
+
+    container.appendChild(figure);
+
+    image.src = item.image;
+
+    addImageFallback(image);
+
+    enableImageZoom(image);
+
+}
+
+function updateTimeline(index) {
+
+    const item = timelineData[index];
+
+    if (!item) return;
+
+    timelineTabs.forEach((tab, i) => {
+
+        tab.classList.toggle(
+            "active",
+            i === index
+        );
+
+        tab.setAttribute(
+            "aria-pressed",
+            String(i === index)
+        );
+
+    });
+
+    document.getElementById(
+        "timelinePeriod"
+    ).textContent = item.period;
+
+    document.getElementById(
+        "timelineTitle"
+    ).textContent = item.title;
+
+    document.getElementById(
+        "timelineWindow"
+    ).textContent =
+        item.title + " — " + item.period;
+
+    document.getElementById(
+        "timelineDescription"
+    ).textContent = item.description;
+
+    document.getElementById(
+        "timelineConnection"
+    ).textContent = item.connection;
+
+    const features =
+        document.getElementById("timelineFeatures");
+
+    features.replaceChildren();
+
+    item.features.forEach(feature => {
+
+        const span =
+            document.createElement("span");
+
+        span.textContent = feature;
+
+        features.appendChild(span);
+
+    });
+
+    const sourceLink =
+        document.getElementById("timelineSource");
+
+    sourceLink.href = item.source;
+
+    createTimelineVisual(item);
+
+}
+
+timelineTabs.forEach(tab => {
+
+    tab.addEventListener("click", () => {
+
+        updateTimeline(
+            Number(tab.dataset.index)
+        );
+
+    });
+
+});
+
+
+/* IMAGE LIGHTBOX */
+
+const imageDialog =
+    document.getElementById("imageDialog");
+
+function openImageViewer(image) {
+
+    if (
+        !image ||
+        image.hidden ||
+        image.dataset.failed === "true"
+    ) {
+
+        return;
+
+    }
+
+    const lightbox =
+        document.getElementById("lightboxImage");
+
+    lightbox.src =
+        image.currentSrc || image.src;
+
+    lightbox.alt = image.alt;
+
+    const figure =
+        image.closest("figure");
+
+    const caption =
+        figure?.querySelector(".image-credit") ||
+        figure?.querySelector("figcaption");
+
+    document.getElementById(
+        "lightboxCaption"
+    ).textContent =
+        caption
+            ? caption.textContent.trim()
+            : image.alt;
+
+    imageDialog.showModal();
+
+}
+
+function enableImageZoom(image) {
+
+    const button =
+        image.closest(".image-expand");
+
+    if (button) {
+
+        button.addEventListener("click", () => {
+
+            openImageViewer(image);
+
+        });
+
+    } else {
+
+        image.setAttribute("tabindex", "0");
+
+        image.setAttribute("role", "button");
+
+        image.setAttribute(
+            "aria-label",
+            "Enlarge image: " + image.alt
+        );
+
+        image.addEventListener("click", () => {
+
+            openImageViewer(image);
+
+        });
+
+        image.addEventListener("keydown", event => {
+
+            if (
+                event.key === "Enter" ||
+                event.key === " "
+            ) {
+
+                event.preventDefault();
+
+                openImageViewer(image);
+
+            }
+
+        });
+
+    }
+
+}
+
+document.querySelectorAll(
+    "img[data-zoom]"
+).forEach(enableImageZoom);
+
+
+/* INTERACTIVE CHATROOM */
+
+document.getElementById("chatForm")
+    .addEventListener("submit", event => {
+
+        event.preventDefault();
+
+        const name =
+            document.getElementById("chatName")
+                .value.trim();
+
+        const input =
+            document.getElementById("chatMessage");
+
+        const message = input.value.trim();
+
+        if (!name || !message) return;
+
+        const line =
+            document.createElement("p");
+
+        const username =
+            document.createElement("strong");
+
+        username.textContent =
+            name + ": ";
+
+        line.appendChild(username);
+
+        line.appendChild(
+            document.createTextNode(message)
+        );
+
+        const messages =
+            document.getElementById("chatMessages");
+
+        messages.appendChild(line);
+
+        messages.scrollTop =
+            messages.scrollHeight;
+
+        input.value = "";
+
+        input.focus();
+
+    });
+
+
+/* HOMEPAGE CUSTOMIZER */
+
+const homepagePreview =
+    document.getElementById("homepagePreview");
+
+const homepageName =
+    document.getElementById("homepageName");
+
+const backgroundSelect =
+    document.getElementById("backgroundSelect");
+
+const textSelect =
+    document.getElementById("textSelect");
+
+const fontSelect =
+    document.getElementById("fontSelect");
+
+const patternSelect =
+    document.getElementById("patternSelect");
+
+function updateHomepage() {
+
+    homepagePreview.style.backgroundColor =
+        backgroundSelect.value;
+
+    homepagePreview.style.color =
+        textSelect.value;
+
+    homepagePreview.style.fontFamily =
+        fontSelect.value + ", monospace";
+
+    homepagePreview.dataset.pattern =
+        patternSelect.value;
+
+    document.getElementById(
+        "homepageTitle"
+    ).textContent =
+        homepageName.value || "My Homepage";
+
+}
+
+homepageName.addEventListener(
+    "input",
+    updateHomepage
+);
+
+[
+    backgroundSelect,
+    textSelect,
+    fontSelect,
+    patternSelect
+
+].forEach(control => {
+
+    control.addEventListener(
+        "change",
+        updateHomepage
+    );
+
+});
+
+document.getElementById("resetHomepage")
+    .addEventListener("click", () => {
+
+        homepageName.value =
+            "Welcome to My Homepage!";
+
+        [
+            backgroundSelect,
+            textSelect,
+            fontSelect,
+            patternSelect
+
+        ].forEach(control => {
+
+            control.selectedIndex = 0;
+
+        });
+
+        updateHomepage();
+
+    });
+
+</script>
+
+</body>
+
+</html>
